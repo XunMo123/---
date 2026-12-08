@@ -1,0 +1,24 @@
+# Keil MDK 编译产物
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.dep
+*.lnp
+*.htm
+
+# Keil 本机 GUI 布局与合并状态（含机器名，无跨机价值）
+*.uvguix.*
+*.merge
+
+# 日志与锁文件
+*.log
+*.log.lock
+*.lock
+
+# VS Code / 系统杂项
+Thumbs.db
+.DS_Store
